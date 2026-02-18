@@ -116,6 +116,16 @@ print("Clone 完成:", target_dir)
 
 在 Jupyter 里可直接运行上述任一段；克隆完成后进入 `target_dir`，执行 `pip install -r requirements.txt` 再按上文「在 Jupyter 上运行」或「使用」运行项目即可。
 
+### 上传到 GitHub（本机已执行 git init 并提交）
+
+项目内已完成首次提交（`git init` + `git add .` + `git commit`）。要推送到 GitHub：
+
+1. 在 [github.com/new](https://github.com/new) 新建仓库，名称填 `ndirs_predictor`（或自定），**不要**勾选 “Add a README”。
+2. 用记事本打开项目里的 **`push_to_github.bat`**，把 `YOUR_GITHUB_USERNAME` 改成你的 GitHub 用户名，保存。
+3. 双击运行 **`push_to_github.bat`**，按提示登录 GitHub 后即可完成上传。
+
+若仓库名不是 `ndirs_predictor`，在同一文件里把 `set REPO=ndirs_predictor` 改成你的仓库名即可。
+
 ## 使用
 
 ```bash
