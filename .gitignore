@@ -1,0 +1,17 @@
+# Generated outputs
+backtest_report*.txt
+backtest_report*.png
+backtest_chart*.png
+predictions*.csv
+best_predictions_summary.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Cache
+cache/
+*.parquet
